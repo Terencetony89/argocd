@@ -1,6 +1,6 @@
 # Argo CD v2.13.5
 # TODO: Pinned to 2.13.x https://github.com/argoproj-labs/argocd-operator/issues/1631#issue-2752065624
-FROM quay.io/argoproj/argocd@sha256:17c471916f3e14c01c599a534944c83a7905c1ba42a486e4ef9b87f58c788658 as argocd
+FROM quay.io/argoproj/argocd@sha256:25c46a1f58b2f774af123756e87c1e7e02f1193279fbe91bdcb5de9460ffe7dd as argocd
 
 # Final Image
 FROM docker.io/library/ubuntu:24.04
